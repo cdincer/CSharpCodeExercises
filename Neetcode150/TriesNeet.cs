@@ -361,7 +361,7 @@ namespace Neetcode150
         class TrieNode3
         {
             public TrieNode3[] children = new TrieNode3[26];
-            public int idx = -1;//this is used to identify it's a word in words array
+            public int arrayIndex = -1;//this is used to identify it's a word in words array
                                 //and replaces isWord bool in other Node implementations
             public int refs = 0;
 
@@ -379,11 +379,11 @@ namespace Neetcode150
                     cur = cur.children[index];
                     cur.refs++;
                 }
-                cur.idx = i;
+                cur.arrayIndex = i;
             }
         }
         
-        private List<string> res = new List<string>();
+        private List<string> result = new List<string>();
         int rl = 0;
         int cl = 0;
 
@@ -406,7 +406,7 @@ namespace Neetcode150
                 }
             }
 
-            return res;
+            return result;
         }
 
         private void Dfs(char[][] board, TrieNode3 node, int r, int c, string[] words)
@@ -425,10 +425,10 @@ namespace Neetcode150
             TrieNode3 prev = node;
             node = node.children[curLetter];
 
-            if (node.idx != -1)
+            if (node.arrayIndex != -1)
             {
-                res.Add(words[node.idx]);
-                node.idx = -1;//set isWord to false.
+                result.Add(words[node.arrayIndex]);
+                node.arrayIndex = -1;//set isWord to false.
                 node.refs--;
 
                 if (node.refs == 0)
