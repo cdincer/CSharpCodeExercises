@@ -5,7 +5,7 @@ namespace CSharpCodeExercises.TestRunner
     public class UnitTest1
     {
         [Theory]
-        [InlineData("aa","a",true)]
+        [InlineData("aa","a",false)]
         public void Test1(string itemString,string pattern,bool output)
         {
             DpTwoNeet isMatchClass = new();
