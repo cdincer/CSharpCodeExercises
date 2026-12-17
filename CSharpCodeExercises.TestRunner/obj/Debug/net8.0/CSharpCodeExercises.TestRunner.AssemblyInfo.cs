@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CSharpCodeExercises.TestRunner")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff0a07a3e79477ac678f5424fc3badf806795267")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+919f7ec34afa572352620a49ea0bd35f7b8188f3")]
 [assembly: System.Reflection.AssemblyProductAttribute("CSharpCodeExercises.TestRunner")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CSharpCodeExercises.TestRunner")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

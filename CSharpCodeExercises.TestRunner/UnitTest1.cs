@@ -13,10 +13,6 @@ namespace CSharpCodeExercises.TestRunner
             Assert.Equal(result, output);
         }
 
-        [Fact]
-        public void Test2()
-        {
-            Assert.Equal(false,true);
-        }
+       
     }
 }
