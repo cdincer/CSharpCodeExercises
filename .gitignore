@@ -31,8 +31,10 @@ bld/
 [Oo]bj/
 [Ll]og/
 [Ll]ogs/
-CSharpCodeExercises.TestRunner/[Bb]in/
-CSharpCodeExercises.TestRunner/[Oo]bj/
+CSharpCodeExercises.TestRunner/[Bb]in/*
+CSharpCodeExercises.TestRunner/[Oo]bj/*
+CSharpCodeExercises.TestRunner/[Bb]in/Debug
+CSharpCodeExercises.TestRunner/[Oo]bj/Debug
 
 # Visual Studio 2015/2017 cache/options directory
 .vs/
@@ -404,3 +406,14 @@ bin/Debug/netcoreapp3.1/CSharpCodeExercises.pdb
 obj/Debug/netcoreapp3.1/CSharpCodeExercises.assets.cache
 obj/Debug/netcoreapp3.1/CSharpCodeExercises.csproj.CoreCompileInputs.cache
 obj/Debug/netcoreapp3.1/CSharpCodeExercises.csproj.FileListAbsolute.txt
+/CSharpCodeExercises.TestRunner/bin/Debug/net8.0/CSharpCodeExercises.TestRunner.dll
+/CSharpCodeExercises.TestRunner/bin/Debug/net8.0/CSharpCodeExercises.TestRunner.pdb
+/CSharpCodeExercises.TestRunner/bin/Debug/net8.0/CSharpCodeExercises.TestRunner.dll
+/CSharpCodeExercises.TestRunner/obj/Debug/net8.0/ref/CSharpCodeExercises.TestRunner.dll
+/CSharpCodeExercises.TestRunner/obj/Debug/net8.0/CSharpCodeExercises.TestRunner.AssemblyInfo.cs
+/CSharpCodeExercises.TestRunner/obj/Debug/net8.0/CSharpCodeExercises.TestRunner.AssemblyInfoInputs.cache
+/CSharpCodeExercises.TestRunner/obj/Debug/net8.0/CSharpCodeExercises.TestRunner.dll
+/CSharpCodeExercises.TestRunner/obj/Debug/net8.0/CSharpCodeExercises.TestRunner.pdb
+/CSharpCodeExercises.TestRunner/obj/Debug/net8.0/CSharpCodeExercises.TestRunner.sourcelink.json
+/CSharpCodeExercises.TestRunner/obj/Debug/net8.0/refint/CSharpCodeExercises.TestRunner.dll
+/CSharpCodeExercises.TestRunner/bin/Debug/net8.0/CSharpCodeExercises.TestRunner.pdb
