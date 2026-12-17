@@ -92,7 +92,7 @@ namespace Neetcode150
         "qzqqqqqzzqqqqzqqzqzqqqqqqqzqqqzqqzzqqqqzzzzqqqqzqqqqzzqqzqqqqqzqzqzqzqzqqqzqzqqqqqqzzqqqqqqzqzzqqqqzqqqzqzzqqzqzqqzqz
         https://leetcode.com/problems/longest-common-subsequence/
         */
-       
+
         public int LongestCommonSubsequence(string text1, string text2)
         {
             int t1l = text1.Length;
@@ -371,7 +371,7 @@ namespace Neetcode150
             {                             //this helps to check the full length of s3L properly
                                           //for example: s1L 5 and s2L 5 and s3L 10, 
                                           // s1[r] == s3[r + c] can be calculated only that way properly.
-                                          
+
                 for (int c = s2L; c >= 0; c--)
                 {
                     //dp[r + 1, c] and dp[r, c  +1] are for checking 
@@ -431,6 +431,10 @@ namespace Neetcode150
             return dp[0];
         }
         #endregion Space Optimized 2-D DP
+        public bool IsInterleaveTemplate(string s1, string s2, string s3)
+        {
+            return false;
+        }
         #endregion
         #region  Longest Increasing Path in a Matrix
         /*
@@ -508,7 +512,7 @@ namespace Neetcode150
             }
             return max;
         }
-        
+
         private int DFS(int[][] matrix, int r, int c)
         {
             int rl = matrix.Length;
@@ -541,6 +545,10 @@ namespace Neetcode150
             }
             memo[r][c] = max;
             return max;
+        }
+        public int LongestIncreasingPathTemplate(int[][] matrix)
+        {
+            return -1;
         }
         #endregion
         #region Distinct Subsequences
@@ -680,7 +688,10 @@ namespace Neetcode150
 
             return dp[0, 0];
         }
-
+        public int MinDistanceTemplate(string word1, string word2)
+        {
+            return -1;
+        }
 
         #endregion
         #region Burst Balloons
@@ -736,46 +747,46 @@ namespace Neetcode150
             return -1;
         }
         #endregion
-            #region Regular Expression Matching
-            /*
-            Given an input string s and a pattern p, implement regular expression matching with support for '.' and '*' where:
-                '.' Matches any single character.​​​​
-                '*' Matches zero or more of the preceding element.
-            The matching should cover the entire input string (not partial).
+        #region Regular Expression Matching
+        /*
+        Given an input string s and a pattern p, implement regular expression matching with support for '.' and '*' where:
+            '.' Matches any single character.​​​​
+            '*' Matches zero or more of the preceding element.
+        The matching should cover the entire input string (not partial).
 
-            Example 1:
-            Input: s = "aa", p = "a"
-            Output: false
-            Explanation: "a" does not match the entire string "aa".
+        Example 1:
+        Input: s = "aa", p = "a"
+        Output: false
+        Explanation: "a" does not match the entire string "aa".
 
-            Example 2:
-            Input: s = "aa", p = "a*"
-            Output: true
-            Explanation: '*' means zero or more of the preceding element, 'a'. Therefore, by repeating 'a' once, it becomes "aa".
+        Example 2:
+        Input: s = "aa", p = "a*"
+        Output: true
+        Explanation: '*' means zero or more of the preceding element, 'a'. Therefore, by repeating 'a' once, it becomes "aa".
 
-            Example 3:
-            Input: s = "ab", p = ".*"
-            Output: true
-            Explanation: ".*" means "zero or more (*) of any character (.)".
+        Example 3:
+        Input: s = "ab", p = ".*"
+        Output: true
+        Explanation: ".*" means "zero or more (*) of any character (.)".
 
-            Constraints:
+        Constraints:
 
-                1 <= s.length <= 20
-                1 <= p.length <= 20
-                s contains only lowercase English letters.
-                p contains only lowercase English letters, '.', and '*'.
-                It is guaranteed for each appearance of the character '*', there will be a previous valid character to match.
+            1 <= s.length <= 20
+            1 <= p.length <= 20
+            s contains only lowercase English letters.
+            p contains only lowercase English letters, '.', and '*'.
+            It is guaranteed for each appearance of the character '*', there will be a previous valid character to match.
 
-            Extra Test Cases:
-            Input: "aaa", Pattern:"ab*ac*a"
-            Input: "mississippi" Pattern:"mis*is*p*."
-            Input "a" Pattern:".*"
-            Input:"ab" Pattern: ".*c" 10 /356 test cases.
-            Input:"mississippi" Pattern:"mis*is*p*." Expected: false 319/351 test cases.
+        Extra Test Cases:
+        Input: "aaa", Pattern:"ab*ac*a"
+        Input: "mississippi" Pattern:"mis*is*p*."
+        Input "a" Pattern:".*"
+        Input:"ab" Pattern: ".*c" 10 /356 test cases.
+        Input:"mississippi" Pattern:"mis*is*p*." Expected: false 319/351 test cases.
 
-            https://leetcode.com/problems/regular-expression-matching/
-            https://neetcode.io/solutions/regular-expression-matching
-            */
+        https://leetcode.com/problems/regular-expression-matching/
+        https://neetcode.io/solutions/regular-expression-matching
+        */
         public bool IsMatch(string stri, string pat)
         {
             // Top down
@@ -829,7 +840,7 @@ namespace Neetcode150
             for (int r = sL; r >= 0; r--)//sL instead of sL - 1 because of * and . symbols requirement for reaching
             {                            //+1 and +2 during those reaches sL can be hit only this way.
                                          //Sample test cases 2 and 3 demonstrate the required reach.
-                for (int c = pL - 1; c >= 0; c--) 
+                for (int c = pL - 1; c >= 0; c--)
                 {
                     //'.' Matches any single character.​​​​
                     bool match = r < sL &&
@@ -864,6 +875,6 @@ namespace Neetcode150
         }
         #endregion Alternative Top Down
         #endregion
-        }
+    }
 }
 
