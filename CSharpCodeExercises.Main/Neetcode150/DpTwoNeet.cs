@@ -92,6 +92,7 @@ namespace Neetcode150
         "qzqqqqqzzqqqqzqqzqzqqqqqqqzqqqzqqzzqqqqzzzzqqqqzqqqqzzqqzqqqqqzqzqzqzqzqqqzqzqqqqqqzzqqqqqqzqzzqqqqzqqqzqzzqqzqzqqzqz
         https://leetcode.com/problems/longest-common-subsequence/
         */
+       
         public int LongestCommonSubsequence(string text1, string text2)
         {
             int t1l = text1.Length;
@@ -603,6 +604,10 @@ namespace Neetcode150
             }
             return dp[0, 0];
         }
+        public int NumDistinctTemplate(string s, string t)
+        {
+            return -1;
+        }
         #endregion
         #region Edit Distance
         /*
@@ -634,15 +639,15 @@ namespace Neetcode150
         Constraints:
             0 <= word1.length, word2.length <= 500
             word1 and word2 consist of lowercase English letters.
-        
+
         Extra Test Cases:
         word1 = "spartan" word2 = "part" Expected 3 1106 / 1146 testcases passed
-    
+
         https://leetcode.com/problems/edit-distance/
         https://neetcode.io/solutions/edit-distance
         */
 
-       
+
         public int MinDistance(string word1, string word2)
         {
             //Bottom up
@@ -725,47 +730,52 @@ namespace Neetcode150
 
             return dp[1, n];
         }
+
+        public int MaxCoinsTemplate(int[] nums)
+        {
+            return -1;
+        }
         #endregion
-        #region Regular Expression Matching
-        /*
-        Given an input string s and a pattern p, implement regular expression matching with support for '.' and '*' where:
-            '.' Matches any single character.​​​​
-            '*' Matches zero or more of the preceding element.
-        The matching should cover the entire input string (not partial).
+            #region Regular Expression Matching
+            /*
+            Given an input string s and a pattern p, implement regular expression matching with support for '.' and '*' where:
+                '.' Matches any single character.​​​​
+                '*' Matches zero or more of the preceding element.
+            The matching should cover the entire input string (not partial).
 
-        Example 1:
-        Input: s = "aa", p = "a"
-        Output: false
-        Explanation: "a" does not match the entire string "aa".
+            Example 1:
+            Input: s = "aa", p = "a"
+            Output: false
+            Explanation: "a" does not match the entire string "aa".
 
-        Example 2:
-        Input: s = "aa", p = "a*"
-        Output: true
-        Explanation: '*' means zero or more of the preceding element, 'a'. Therefore, by repeating 'a' once, it becomes "aa".
+            Example 2:
+            Input: s = "aa", p = "a*"
+            Output: true
+            Explanation: '*' means zero or more of the preceding element, 'a'. Therefore, by repeating 'a' once, it becomes "aa".
 
-        Example 3:
-        Input: s = "ab", p = ".*"
-        Output: true
-        Explanation: ".*" means "zero or more (*) of any character (.)".
+            Example 3:
+            Input: s = "ab", p = ".*"
+            Output: true
+            Explanation: ".*" means "zero or more (*) of any character (.)".
 
-        Constraints:
+            Constraints:
 
-            1 <= s.length <= 20
-            1 <= p.length <= 20
-            s contains only lowercase English letters.
-            p contains only lowercase English letters, '.', and '*'.
-            It is guaranteed for each appearance of the character '*', there will be a previous valid character to match.
+                1 <= s.length <= 20
+                1 <= p.length <= 20
+                s contains only lowercase English letters.
+                p contains only lowercase English letters, '.', and '*'.
+                It is guaranteed for each appearance of the character '*', there will be a previous valid character to match.
 
-        Extra Test Cases:
-        Input: "aaa", Pattern:"ab*ac*a"
-        Input: "mississippi" Pattern:"mis*is*p*."
-        Input "a" Pattern:".*"
-        Input:"ab" Pattern: ".*c" 10 /356 test cases.
-        Input:"mississippi" Pattern:"mis*is*p*." Expected: false 319/351 test cases.
+            Extra Test Cases:
+            Input: "aaa", Pattern:"ab*ac*a"
+            Input: "mississippi" Pattern:"mis*is*p*."
+            Input "a" Pattern:".*"
+            Input:"ab" Pattern: ".*c" 10 /356 test cases.
+            Input:"mississippi" Pattern:"mis*is*p*." Expected: false 319/351 test cases.
 
-        https://leetcode.com/problems/regular-expression-matching/
-        https://neetcode.io/solutions/regular-expression-matching
-        */
+            https://leetcode.com/problems/regular-expression-matching/
+            https://neetcode.io/solutions/regular-expression-matching
+            */
         public bool IsMatch(string stri, string pat)
         {
             // Top down
@@ -847,8 +857,13 @@ namespace Neetcode150
 
             return dp[0, 0];
         }
+
+        public bool IsMatchTemplate(string s, string p)
+        {
+            return false;
+        }
         #endregion Alternative Top Down
         #endregion
-    }
+        }
 }
 
