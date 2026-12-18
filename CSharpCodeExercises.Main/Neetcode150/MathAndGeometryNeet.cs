@@ -432,6 +432,10 @@ namespace Neetcode150
             result = result * result;
             return n % 2 == 1 ? result * x : result;
         }
+         public double MyPowTemplate(double x, long n)
+        {
+            return 0.0;
+        }
         #endregion Pow(x, n)
         #region Multiply Strings
         /*

@@ -70,5 +70,26 @@ namespace CSharpCodeExercises.TestRunner
             Assert.Equal(output,result);
         }
 
+
+// Example 2:
+//         Input: x = , n = 3
+//         Output: 
+
+//         Example 3:
+//         Input: x = 2.00000, n = -2
+//         Output: 0.25000
+//         Explanation: 2-2 = 1/22 = 1/4 = 0.25
+
+        [Theory]
+        [InlineData(2,10,1024)]
+        [InlineData(2.10000, 3, 9.26100)]
+        [InlineData(2.00000, -2, 0.25000)]
+        public void PowXnTests(double x,long n,double output)
+        {
+            MathAndGeometryNeet mathAndGeometryNeetTestClass = new();
+            double result = mathAndGeometryNeetTestClass.MyPowTemplate(x,n);
+            Assert.Equal(output,result);
+        }
+
     }
 }
