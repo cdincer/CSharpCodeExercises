@@ -49,7 +49,7 @@ namespace Neetcode150
         {
             int left = 0;
             int right = matrix.Length - 1;
-            
+
             while (left < right)
             {
                 int limit = right - left;
@@ -60,7 +60,7 @@ namespace Neetcode150
 
                     int topLeft = matrix[top][left + i];
                     // to Top Left from Bottom Left
-                    matrix[top][left + i] = matrix[bottom - i][left]; 
+                    matrix[top][left + i] = matrix[bottom - i][left];
                     //to Bottom Left from Bottom Right
                     matrix[bottom - i][left] = matrix[bottom][right - i];
                     //to Bottom Right from Top Right
@@ -115,7 +115,7 @@ namespace Neetcode150
                 {
                     result.Add(matrix[top][c]);
                 }
-                
+
                 top++;
 
                 for (int r = top; r <= bottom; r++)
@@ -140,7 +140,7 @@ namespace Neetcode150
                     result.Add(matrix[r][left]);
                 }
                 left++;
-                
+
                 if (top > bottom || left > right)
                     break;
             }
@@ -187,8 +187,13 @@ namespace Neetcode150
             }
             return result;
         }
-       #endregion
-       
+        #endregion
+
+        public IList<int> SpiralOrderTemplate(int[][] matrix)
+        {
+          
+            return new List<int> ();
+        }
         #endregion
         #region Set Matrix Zeroes
         /*
@@ -494,6 +499,10 @@ namespace Neetcode150
 
             return results.ToString();
         }
+         public string MultiplyTemplate(string num1, string num2)
+        {
+        return "";
+        }
         #endregion Multiply Strings
         #region Detect Squares
         /*
@@ -582,6 +591,20 @@ namespace Neetcode150
                     result += _pointsCounter.GetValueOrDefault((px, y), 0) * _pointsCounter.GetValueOrDefault((x, py), 0);
                 }
                 return result;
+            }
+        }
+
+
+        public class DetectSquaresTemplate
+        {
+            public void AddTemplate(int[] point)
+            {
+
+            }
+
+            public int CountTemplate(int[] point)
+            {
+                return -1;
             }
         }
         #endregion Detect Squares
