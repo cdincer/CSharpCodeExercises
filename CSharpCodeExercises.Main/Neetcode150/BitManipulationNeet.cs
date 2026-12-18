@@ -317,6 +317,11 @@ namespace Neetcode150
 
             return result;
         }
+
+        public int ReverseTemplate(int x)
+        {
+            return -1;
+        }
         #endregion
     }
 }
