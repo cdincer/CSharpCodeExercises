@@ -340,7 +340,12 @@ namespace Neetcode150
 
             return dfsResult;
         }
-       
+
+        public int SwimInWaterTemplate(int[][] grid)
+        {
+            return -1;
+        }
+
         #endregion
         #region Foreign/Alien Dictionary (Two names on Neetcode - different one in roadmap another one in question page)
         /*

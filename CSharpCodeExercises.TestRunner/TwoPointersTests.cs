@@ -40,7 +40,7 @@ public class TwoPointersTests
     public void Sum3Tests(int[] nums, List<List<int>> output)
     {
         TwoPointers twoPointersTestClass = new();
-        List<List<int>> result = twoPointersTestClass.ThreeSumTemplate(nums);
+        IList<IList<int>> result = twoPointersTestClass.ThreeSumTemplate(nums);
         Assert.Equal(output, result);
     }
 }

@@ -231,9 +231,9 @@ namespace Neetcode150
             }
             return res;
         }
-        public List<List<int>> ThreeSumTemplate(int[] nums)
+        public IList<IList<int>> ThreeSumTemplate(int[] nums)
         {
-            List<List<int>> result = new();
+            List<IList<int>> result = new();
 
             return result;
         }
