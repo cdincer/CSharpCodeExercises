@@ -231,6 +231,12 @@ namespace Neetcode150
             }
             return res;
         }
+        public List<List<int>> ThreeSumTemplate(int[] nums)
+        {
+            List<List<int>> result = new();
+
+            return result;
+        }
         #endregion
         #region Container With Most Water
         /*
