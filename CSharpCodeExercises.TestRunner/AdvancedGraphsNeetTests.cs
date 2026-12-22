@@ -36,11 +36,16 @@ public class AdvancedGraphsNeetTests
         AdvancedGraphsNeet advancedGraphNeetTestClass = new();
         int result = advancedGraphNeetTestClass.SwimInWaterTemplate(grid);
         Assert.Equal(output, result);
-    }
+     }
+
 
     [Theory]
     [InlineData(new string[] {"z","o"},"zo")]
     [InlineData(new string[] {"hrn","hrf","er","enn","rfnn"},"hernf")]
+    [InlineData(new string[] {"wrt","wrf","er","ett","rftt","te"},"wertf")]
+    [InlineData(new string[] {"abc","bcd","cde"},"edabc")]
+    [InlineData(new string[] {"wrtkj","wrt"},"")]
+    [InlineData(new string[] {"abcdefgh","bdefghij","cghij","dfghij","efghij","fghij","ghij","hij","ij","j","abcdefghi","bdefghijk","cghijk","dfghijk","efghijk","fghijk","ghijk","hijk","ijk","jk","k"},"")]
     //Foreign/Alien Dictionary 
     public void AlienDictionaryTests(string[] words,string output)
     {

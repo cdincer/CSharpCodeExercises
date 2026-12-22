@@ -391,7 +391,7 @@ namespace Neetcode150
         */
         //Neetcode's website is terrible for doing this problem, 
         //there will be irrelevant errors
-        public string foreignDictionary(string[] words)
+        public string ForeignDictionary(string[] words)
         {
             Dictionary<char, HashSet<char>> dict = new();
 
