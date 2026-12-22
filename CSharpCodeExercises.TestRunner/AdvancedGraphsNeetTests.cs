@@ -38,4 +38,14 @@ public class AdvancedGraphsNeetTests
         Assert.Equal(output, result);
     }
 
+    [Theory]
+    [InlineData(new string[] {"z","o"},"zo")]
+    [InlineData(new string[] {"hrn","hrf","er","enn","rfnn"},"hernf")]
+    //Foreign/Alien Dictionary 
+    public void AlienDictionaryTests(string[] words,string output)
+    {
+        AdvancedGraphsNeet advancedGraphNeetTestClass = new();
+        string result = advancedGraphNeetTestClass.foreignDictionaryTemplate(grid);
+        Assert.Equal(output, result);
+    }
 }
