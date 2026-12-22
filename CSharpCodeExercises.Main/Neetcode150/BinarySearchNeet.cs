@@ -278,7 +278,7 @@ namespace Neetcode150
         */
 
         //Standard binary search version.
-        public int FindMinAlt(int[] nums)
+        public int FindMin(int[] nums)
         {
 
             if (nums[0] < nums[^1])
@@ -306,6 +306,11 @@ namespace Neetcode150
             }
 
             return res;
+        }
+
+        public int FindMinTemplate(int[] nums)
+        {
+            return -1;
         }
         #endregion
         #region Search in Rotated Sorted Array
