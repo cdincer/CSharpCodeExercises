@@ -455,6 +455,10 @@ namespace Neetcode150
             result.Reverse();
             return string.Join("", result);
         }
+        public string ForeignDictionaryTemplate(string[] words)
+        {
+            return "";
+        }
         #endregion
         #region Cheapest Flights Within K Stops
         /*
