@@ -50,7 +50,7 @@ public class AdvancedGraphsNeetTests
     public void AlienDictionaryTests(string[] words,string output)
     {
         AdvancedGraphsNeet advancedGraphNeetTestClass = new();
-        string result = advancedGraphNeetTestClass.ForeignDictionaryTemplate(grid);
+        string result = advancedGraphNeetTestClass.ForeignDictionaryTemplate(words);
         Assert.Equal(output, result);
     }
 }
